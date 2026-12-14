@@ -85,8 +85,22 @@ class IconDeployer:
                 reported_pkgs.add(pkg)
         return mappings
 
+    def _reset_launcher_cache(self, stop_gip=True):
+        print("🧹 正在清理 Pixel Launcher 图标缓存并重启桌面...")
+        self.adb.root(f"rm -f /data/data/{self.launcher_pkg}/databases/app_icons.db*")
+        self.adb.root(f"killall {self.launcher_pkg}")
+        if stop_gip:
+            self.adb.root(f"am force-stop {self.gip_pkg}")
+
     def sync_global_icon_pack(self, apk_path=None):
         self.adb.ensure_connected()
+        has_gip_db = self.adb.run("shell", f"su -c '[ -f {self.gip_db_path} ]'", check=False).returncode == 0
+        if not has_gip_db:
+            print("ℹ️ 设备未检测到 Global Icon Pack 数据库，跳过 GIP 同步（纯 PLEnhanced 模式）")
+            self._reset_launcher_cache(stop_gip=False)
+            print("✨ 桌面缓存已清理，APK 图标将由启动器/PLEnhanced 重新加载。")
+            return
+
         target_apk = apk_path or self.apk_path
         local_tmp = tempfile.mktemp(prefix="mc_gip_", suffix=".db")
         remote_push = f"/data/local/tmp/mc_push_{os.getpid()}.db"
@@ -156,10 +170,7 @@ class IconDeployer:
             )
             self.adb.root(f"cp {remote_push} {self.gip_db_path}.bak")
 
-            print("🧹 正在清理 Pixel Launcher 图标缓存并重启桌面...")
-            self.adb.root(f"rm -f /data/data/{self.launcher_pkg}/databases/app_icons.db*")
-            self.adb.root(f"killall {self.launcher_pkg}")
-            self.adb.root(f"am force-stop {self.gip_pkg}")
+            self._reset_launcher_cache(stop_gip=True)
         finally:
             self.adb.run("shell", f"su -c 'rm -f {remote_push}'", check=False)
             if os.path.exists(local_tmp):
