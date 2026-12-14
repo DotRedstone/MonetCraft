@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- [Secondary 0.45: Topology Arcs] -->
+  <g fill="none" stroke="#004D62" stroke-opacity="0.45" stroke-width="24" stroke-linecap="round">
+    <path d="M 432,406 A 156,156 0 0 0 356,558"/>
+    <path d="M 592,406 A 156,156 0 0 1 668,558"/>
+    <path d="M 446,685 A 156,156 0 0 0 578,685"/>
+  </g>
+  <!-- [Secondary 0.45: Node Shoulders & Eye Sclera] -->
+  <g fill="#004D62" fill-opacity="0.45">
+    <path d="M 458,418 C 458,386 480,372 512,372 C 544,372 566,386 566,418 C 566,424 561,428 555,428 L 469,428 C 463,428 458,424 458,418 Z"/>
+    <path d="M 314,686 C 314,654 336,640 368,640 C 400,640 422,654 422,686 C 422,692 417,696 411,696 L 325,696 C 319,696 314,692 314,686 Z"/>
+    <path d="M 602,686 C 602,654 624,640 656,640 C 688,640 710,654 710,686 C 710,692 705,696 699,696 L 613,696 C 607,696 602,692 602,686 Z"/>
+    <path d="M 458,538 Q 512,492 566,538 Q 512,584 458,538 Z"/>
+  </g>
+  <!-- [Primary 1.0: Node Heads, Magnifier, Pupil] -->
+  <g fill="#004D62">
+    <circle cx="512" cy="336" r="29"/>
+    <circle cx="368" cy="604" r="29"/>
+    <circle cx="656" cy="604" r="29"/>
+    <circle cx="512" cy="538" r="19"/>
+  </g>
+  <g fill="none" stroke="#004D62" stroke-linecap="round">
+    <circle cx="512" cy="538" r="74" stroke-width="24"/>
+    <path d="M 567,593 L 604,630" stroke-width="26"/>
+  </g>
+</svg>

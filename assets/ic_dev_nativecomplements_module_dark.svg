@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <circle cx="512" cy="512" r="470" fill="#1D3138"/>
+  <g transform="translate(512, 518) scale(0.92) translate(-512, -512)">
+    <!-- [Secondary 0.45: Layered Fan Cards on Left] -->
+    <g fill="#BAEAFF" fill-opacity="0.45">
+      <path d="M 358,520 L 314,606 C 304,626 312,648 332,658 L 352,668 C 362,673 372,666 372,654 L 372,528 C 372,516 362,512 358,520 Z"/>
+      <path d="M 408,526 L 408,664 C 408,686 426,704 448,704 L 466,704 C 478,704 484,693 479,682 L 420,524 C 416,514 408,516 408,526 Z"/>
+    </g>
+    <!-- [Primary 1.0: Tilted Window Card + Top-Left Dot] -->
+    <g transform="rotate(-21 564 504)">
+      <rect x="462" y="346" width="204" height="316" rx="28" fill="none" stroke="#BAEAFF" stroke-width="38"/>
+      <circle cx="514" cy="404" r="21" fill="#BAEAFF"/>
+    </g>
+  </g>
+</svg>

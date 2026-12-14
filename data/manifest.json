@@ -386,5 +386,65 @@
     "dark_png": "output/ic_org_chromium_webapk_a8cf08b004289de50_v2_dark_512.png",
     "fg_png": "output/ic_org_chromium_webapk_a8cf08b004289de50_v2_fg_512.png",
     "mono_png": "output/ic_org_chromium_webapk_a8cf08b004289de50_v2_mono_512.png"
+  },
+  {
+    "pkg": "com.expressive.keyboard",
+    "activity": "com.expressive.keyboard.LauncherDefault",
+    "name": "Expressive Keyboard",
+    "drawable": "ic_com_expressive_keyboard",
+    "normal_png": "output/ic_com_expressive_keyboard_normal_512.png",
+    "dark_png": "output/ic_com_expressive_keyboard_dark_512.png",
+    "fg_png": "output/ic_com_expressive_keyboard_fg_512.png",
+    "mono_png": "output/ic_com_expressive_keyboard_mono_512.png"
+  },
+  {
+    "pkg": "com.kkrainbow.easytier",
+    "activity": "com.kkrainbow.easytier.MainActivity",
+    "name": "easytier-gui",
+    "drawable": "ic_com_kkrainbow_easytier",
+    "normal_png": "output/ic_com_kkrainbow_easytier_normal_512.png",
+    "dark_png": "output/ic_com_kkrainbow_easytier_dark_512.png",
+    "fg_png": "output/ic_com_kkrainbow_easytier_fg_512.png",
+    "mono_png": "output/ic_com_kkrainbow_easytier_mono_512.png"
+  },
+  {
+    "pkg": "com.midea.vm.washer",
+    "activity": "com.midea.vm.washer.ui.activity.SplashActivity",
+    "name": "U净",
+    "drawable": "ic_com_midea_vm_washer",
+    "normal_png": "output/ic_com_midea_vm_washer_normal_512.png",
+    "dark_png": "output/ic_com_midea_vm_washer_dark_512.png",
+    "fg_png": "output/ic_com_midea_vm_washer_fg_512.png",
+    "mono_png": "output/ic_com_midea_vm_washer_mono_512.png"
+  },
+  {
+    "pkg": "com.sangfor.vpn.client.phone",
+    "activity": "com.sangfor.vpn.client.phone.WelcomeActivity",
+    "name": "EasyConnect",
+    "drawable": "ic_com_sangfor_vpn_client_phone",
+    "normal_png": "output/ic_com_sangfor_vpn_client_phone_normal_512.png",
+    "dark_png": "output/ic_com_sangfor_vpn_client_phone_dark_512.png",
+    "fg_png": "output/ic_com_sangfor_vpn_client_phone_fg_512.png",
+    "mono_png": "output/ic_com_sangfor_vpn_client_phone_mono_512.png"
+  },
+  {
+    "pkg": "dev.orca.app",
+    "activity": "dev.orca.app.MainActivity",
+    "name": "Orca",
+    "drawable": "ic_dev_orca_app",
+    "normal_png": "output/ic_dev_orca_app_normal_512.png",
+    "dark_png": "output/ic_dev_orca_app_dark_512.png",
+    "fg_png": "output/ic_dev_orca_app_fg_512.png",
+    "mono_png": "output/ic_dev_orca_app_mono_512.png"
+  },
+  {
+    "pkg": "dev.nativecomplements.module",
+    "activity": "dev.local.sunwindowdemo.MainActivity",
+    "name": "类原生补全计划",
+    "drawable": "ic_dev_nativecomplements_module",
+    "normal_png": "output/ic_dev_nativecomplements_module_normal_512.png",
+    "dark_png": "output/ic_dev_nativecomplements_module_dark_512.png",
+    "fg_png": "output/ic_dev_nativecomplements_module_fg_512.png",
+    "mono_png": "output/ic_dev_nativecomplements_module_mono_512.png"
   }
 ]

@@ -186,4 +186,25 @@
     <item component="ComponentInfo{org.chromium.webapk.a8cf08b004289de50_v2/.H2OOpaqueMainActivity}" drawable="ic_org_chromium_webapk_a8cf08b004289de50_v2" name="Cursor" />
     <item component="ComponentInfo{org.chromium.webapk.a8cf08b004289de50_v2/org.chromium.webapk.a8cf08b004289de50_v2.MainActivity}" drawable="ic_org_chromium_webapk_a8cf08b004289de50_v2" name="Cursor" />
     <item component="ComponentInfo{org.chromium.webapk.a8cf08b004289de50_v2/.MainActivity}" drawable="ic_org_chromium_webapk_a8cf08b004289de50_v2" name="Cursor" />
+    <item component="ComponentInfo{com.expressive.keyboard/com.expressive.keyboard.LauncherDefault}" drawable="ic_com_expressive_keyboard" name="Expressive Keyboard" />
+    <item component="ComponentInfo{com.expressive.keyboard/.LauncherDefault}" drawable="ic_com_expressive_keyboard" name="Expressive Keyboard" />
+    <item component="ComponentInfo{com.expressive.keyboard/com.expressive.keyboard.MainActivity}" drawable="ic_com_expressive_keyboard" name="Expressive Keyboard" />
+    <item component="ComponentInfo{com.expressive.keyboard/.MainActivity}" drawable="ic_com_expressive_keyboard" name="Expressive Keyboard" />
+    <item component="ComponentInfo{com.kkrainbow.easytier/com.kkrainbow.easytier.MainActivity}" drawable="ic_com_kkrainbow_easytier" name="easytier-gui" />
+    <item component="ComponentInfo{com.kkrainbow.easytier/.MainActivity}" drawable="ic_com_kkrainbow_easytier" name="easytier-gui" />
+    <item component="ComponentInfo{com.midea.vm.washer/com.midea.vm.washer.ui.activity.SplashActivity}" drawable="ic_com_midea_vm_washer" name="U净" />
+    <item component="ComponentInfo{com.midea.vm.washer/.ui.activity.SplashActivity}" drawable="ic_com_midea_vm_washer" name="U净" />
+    <item component="ComponentInfo{com.midea.vm.washer/.SplashActivity}" drawable="ic_com_midea_vm_washer" name="U净" />
+    <item component="ComponentInfo{com.midea.vm.washer/com.midea.vm.washer.MainActivity}" drawable="ic_com_midea_vm_washer" name="U净" />
+    <item component="ComponentInfo{com.midea.vm.washer/.MainActivity}" drawable="ic_com_midea_vm_washer" name="U净" />
+    <item component="ComponentInfo{com.sangfor.vpn.client.phone/com.sangfor.vpn.client.phone.WelcomeActivity}" drawable="ic_com_sangfor_vpn_client_phone" name="EasyConnect" />
+    <item component="ComponentInfo{com.sangfor.vpn.client.phone/.WelcomeActivity}" drawable="ic_com_sangfor_vpn_client_phone" name="EasyConnect" />
+    <item component="ComponentInfo{com.sangfor.vpn.client.phone/com.sangfor.vpn.client.phone.MainActivity}" drawable="ic_com_sangfor_vpn_client_phone" name="EasyConnect" />
+    <item component="ComponentInfo{com.sangfor.vpn.client.phone/.MainActivity}" drawable="ic_com_sangfor_vpn_client_phone" name="EasyConnect" />
+    <item component="ComponentInfo{dev.orca.app/dev.orca.app.MainActivity}" drawable="ic_dev_orca_app" name="Orca" />
+    <item component="ComponentInfo{dev.orca.app/.MainActivity}" drawable="ic_dev_orca_app" name="Orca" />
+    <item component="ComponentInfo{dev.nativecomplements.module/dev.local.sunwindowdemo.MainActivity}" drawable="ic_dev_nativecomplements_module" name="类原生补全计划" />
+    <item component="ComponentInfo{dev.nativecomplements.module/.dev.local.sunwindowdemo.MainActivity}" drawable="ic_dev_nativecomplements_module" name="类原生补全计划" />
+    <item component="ComponentInfo{dev.nativecomplements.module/.MainActivity}" drawable="ic_dev_nativecomplements_module" name="类原生补全计划" />
+    <item component="ComponentInfo{dev.nativecomplements.module/dev.nativecomplements.module.MainActivity}" drawable="ic_dev_nativecomplements_module" name="类原生补全计划" />
 </resources>

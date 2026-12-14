@@ -36,4 +36,10 @@
     <item drawable="ic_com_xyhui" />
     <item drawable="ic_io_github_ccch1mneyyy_dsh_app" />
     <item drawable="ic_org_chromium_webapk_a8cf08b004289de50_v2" />
+    <item drawable="ic_com_expressive_keyboard" />
+    <item drawable="ic_com_kkrainbow_easytier" />
+    <item drawable="ic_com_midea_vm_washer" />
+    <item drawable="ic_com_sangfor_vpn_client_phone" />
+    <item drawable="ic_dev_orca_app" />
+    <item drawable="ic_dev_nativecomplements_module" />
 </resources>
